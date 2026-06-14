@@ -1,0 +1,13 @@
+#!/bin/bash
+# switch-greetd - Switch display manager to greetd (dms-greeter)
+# Usage: sudo switch-greetd
+
+echo "🔄 Mematikan layanan sddm..."
+systemctl disable sddm.service --quiet
+
+echo "✅ Mengaktifkan layanan greetd..."
+systemctl enable greetd.service --quiet
+
+echo "🎉 Selesai! Display Manager telah diubah ke Greetd (dms-greeter)."
+echo ""
+echo "⚠️  Reboot untuk efek: sudo reboot"

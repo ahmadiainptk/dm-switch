@@ -1,0 +1,13 @@
+#!/bin/bash
+# switch-sddm - Switch display manager to SDDM
+# Usage: sudo switch-sddm
+
+echo "🔄 Mematikan layanan greetd..."
+systemctl disable greetd.service --quiet
+
+echo "✅ Mengaktifkan layanan sddm..."
+systemctl enable sddm.service --quiet
+
+echo "🎉 Selesai! Display Manager telah diubah ke SDDM."
+echo ""
+echo "⚠️  Reboot untuk efek: sudo reboot"
